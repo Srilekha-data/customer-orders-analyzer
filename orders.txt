@@ -1,0 +1,7 @@
+John,250
+Sarah,120
+Mike,500
+John,300
+Sarah,180
+David,700
+Mike,200
